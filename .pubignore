@@ -1,0 +1,12 @@
+# Generated files
+coverage/
+*.vm.json
+firebase-debug.log
+
+# Development files
+.dart_tool/
+.packages
+build/
+
+# others
+.github/

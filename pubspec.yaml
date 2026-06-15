@@ -1,0 +1,23 @@
+name: flutter_luax
+description: >
+  Flutter widget bindings for Luax, enabling Flutter apps to dynamically
+  update and generate their UI from local or remote Lua scripts.
+version: 0.1.0
+publish_to: none
+# TODO: publish luax to pub.dev first, then replace the git dependency below.
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  luax:
+    git: https://github.com/NaivG/Luax
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0

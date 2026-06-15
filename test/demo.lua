@@ -1,0 +1,1 @@
+return Text:new("hello")

@@ -1,0 +1,8 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # The example imports `package:luax/lua.dart` to talk to `LuaState`
+    # directly. That's a transitive dep — we're not going to add `luax`
+    # to the example's pubspec for this minor reason.
+    depend_on_referenced_packages: ignore
